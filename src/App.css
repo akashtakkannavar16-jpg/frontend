@@ -1,0 +1,18 @@
+.logo-syle{
+    height: 200px;
+    width: 200px;
+    background-size: cover;
+}
+.search-bar{
+    width: 400px;
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    border-inline-end-color: rgb(216, 125, 6);
+}
+ 
+.b1{
+    box-shadow: 30px;
+}

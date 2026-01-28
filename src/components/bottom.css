@@ -1,0 +1,33 @@
+
+
+.foot{
+    width: 100vw;
+    background-color: rgb(102, 102, 102);
+    display: flex;
+    gap: 200px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.foot div{
+    width: 200px;
+}
+
+.foot div h3{
+    font-size: 22px;
+}
+
+.foot div p{
+    font-size: 18px;
+}
+    
+.social{
+    display: flex;
+    gap: 10px;
+}
+
+.social img{
+    height: 30px;
+    width: 30px;
+}
